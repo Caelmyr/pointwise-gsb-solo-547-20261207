@@ -1,0 +1,138 @@
+{
+  "sharedStartingContour": {
+    "cardA": "glide",
+    "cardB": "slip",
+    "position": [
+      1,
+      0
+    ],
+    "rim": 4,
+    "oldExport": "dial-old.png via oldMark()"
+  },
+  "glide": {
+    "card": "glide",
+    "startContour": {
+      "p": [
+        1,
+        0
+      ],
+      "rim": 4,
+      "oldMark": {
+        "radius": 4,
+        "position": [
+          1,
+          0
+        ],
+        "turn": 0
+      }
+    },
+    "tick": 1,
+    "world": {
+      "p": [
+        2,
+        0
+      ],
+      "v": [
+        1,
+        0
+      ]
+    },
+    "dial": {
+      "q": [
+        0,
+        -2
+      ],
+      "u": [
+        0,
+        -1
+      ]
+    },
+    "firstStroke": {
+      "t": 1,
+      "command": "wait",
+      "impulse": [
+        0,
+        0
+      ],
+      "p": [
+        2,
+        0
+      ],
+      "v": [
+        1,
+        0
+      ],
+      "q": [
+        0,
+        -2
+      ],
+      "u": [
+        0,
+        -1
+      ]
+    }
+  },
+  "slip": {
+    "card": "slip",
+    "startContour": {
+      "p": [
+        1,
+        0
+      ],
+      "rim": 4,
+      "oldMark": {
+        "radius": 4,
+        "position": [
+          1,
+          0
+        ],
+        "turn": 0
+      }
+    },
+    "tick": 1,
+    "world": {
+      "p": [
+        1,
+        1
+      ],
+      "v": [
+        0,
+        1
+      ]
+    },
+    "dial": {
+      "q": [
+        1,
+        -1
+      ],
+      "u": [
+        1,
+        0
+      ]
+    },
+    "firstStroke": {
+      "t": 1,
+      "command": "wait",
+      "impulse": [
+        0,
+        0
+      ],
+      "p": [
+        1,
+        1
+      ],
+      "v": [
+        0,
+        1
+      ],
+      "q": [
+        1,
+        -1
+      ],
+      "u": [
+        1,
+        0
+      ]
+    }
+  }
+}

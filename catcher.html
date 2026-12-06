@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Inertia Dial · 夹座首读交接 390px</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"></head>
+<body class="narrow-body"><main class="shell narrow-shell">
+<header class="narrow-header"><p>Catcher handoff · 390px</p><h1>夹座 X→Y 首读交接</h1></header>
+<section class="hand-card">
+  <div class="bar"><label class="file">加载 X 首读原单 <input id="ch-open" type="file" accept=".json,application/json"></label></div>
+  <p id="ch-verify" class="ho-verify" role="status" aria-live="polite">请先在普通页对同一短件完成真实 X 读，并保存“X 首读原单”。</p>
+  <div class="ch-bind" id="ch-bind"></div>
+  <div class="bar">
+    <label>实夹座 <select id="ch-site" aria-label="Catcher seat">
+      <option value="fixed">Fixed · ω=0</option>
+      <option value="rotor">Rotor · ω=0.5</option>
+      <option value="covered">Covered · ω=0，罩 Y</option>
+    </select></label>
+    <label>第二读轴 <select id="ch-axis" aria-label="Readout axis"><option value="0">X</option><option value="1" selected>Y</option></select></label>
+    <button id="ch-read">Read velocity（实读）</button>
+  </div>
+  <output id="ch-value" class="ch-value" aria-live="polite"></output>
+  <div class="bar"><button id="ch-judge" disabled>判定（两向 ≤ 1.25）</button><button id="ch-sign" class="sign-button" disabled>签收并导出回执</button></div>
+  <p id="ch-verdict" class="ch-verdict" role="status" aria-live="polite"></p>
+  <p id="ch-status" class="ho-sign-status" role="status" aria-live="polite"></p>
+</section>
+</main><script type="module" src="src/catcher-page.mjs"></script></body></html>

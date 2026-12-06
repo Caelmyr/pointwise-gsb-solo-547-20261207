@@ -1,0 +1,188 @@
+{
+  "limit": 1.25,
+  "formula": "relative = u - omega*(-q_y, q_x), u = R(-t)v",
+  "short": [
+    {
+      "piece": "short wait,N,N,S",
+      "seat": {
+        "id": "fixed",
+        "label": "固定夹座",
+        "omega": 0,
+        "blockedAxis": null
+      },
+      "exit": {
+        "tick": 4,
+        "p": [
+          1,
+          -2
+        ],
+        "v": [
+          -1,
+          -1
+        ],
+        "q": [
+          1,
+          -2
+        ],
+        "u": [
+          -1,
+          -1
+        ]
+      },
+      "x": -1,
+      "y": -1
+    },
+    {
+      "piece": "short wait,N,N,S",
+      "seat": {
+        "id": "rotor",
+        "label": "实转夹座",
+        "omega": 0.5,
+        "blockedAxis": null
+      },
+      "exit": {
+        "tick": 4,
+        "p": [
+          1,
+          -2
+        ],
+        "v": [
+          -1,
+          -1
+        ],
+        "q": [
+          1,
+          -2
+        ],
+        "u": [
+          -1,
+          -1
+        ]
+      },
+      "x": -2,
+      "y": -1.5
+    },
+    {
+      "piece": "short wait,N,N,S",
+      "seat": {
+        "id": "covered",
+        "label": "罩覆夹座",
+        "omega": 0,
+        "blockedAxis": 1
+      },
+      "exit": {
+        "tick": 4,
+        "p": [
+          1,
+          -2
+        ],
+        "v": [
+          -1,
+          -1
+        ],
+        "q": [
+          1,
+          -2
+        ],
+        "u": [
+          -1,
+          -1
+        ]
+      },
+      "x": -1,
+      "y": null
+    }
+  ],
+  "frugal": [
+    {
+      "piece": "frugal wait,N,wait,wait,N",
+      "seat": {
+        "id": "fixed",
+        "label": "固定夹座",
+        "omega": 0,
+        "blockedAxis": null
+      },
+      "exit": {
+        "tick": 5,
+        "p": [
+          2,
+          1
+        ],
+        "v": [
+          0,
+          1
+        ],
+        "q": [
+          1,
+          -2
+        ],
+        "u": [
+          1,
+          0
+        ]
+      },
+      "x": 1,
+      "y": 0
+    },
+    {
+      "piece": "frugal wait,N,wait,wait,N",
+      "seat": {
+        "id": "rotor",
+        "label": "实转夹座",
+        "omega": 0.5,
+        "blockedAxis": null
+      },
+      "exit": {
+        "tick": 5,
+        "p": [
+          2,
+          1
+        ],
+        "v": [
+          0,
+          1
+        ],
+        "q": [
+          1,
+          -2
+        ],
+        "u": [
+          1,
+          0
+        ]
+      },
+      "x": 0,
+      "y": -0.5
+    },
+    {
+      "piece": "frugal wait,N,wait,wait,N",
+      "seat": {
+        "id": "covered",
+        "label": "罩覆夹座",
+        "omega": 0,
+        "blockedAxis": 1
+      },
+      "exit": {
+        "tick": 5,
+        "p": [
+          2,
+          1
+        ],
+        "v": [
+          0,
+          1
+        ],
+        "q": [
+          1,
+          -2
+        ],
+        "u": [
+          1,
+          0
+        ]
+      },
+      "x": 1,
+      "y": null
+    }
+  ]
+}

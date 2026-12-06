@@ -1,0 +1,17 @@
+{
+  "out": "/workspace/evidence",
+  "normalPlans": 8,
+  "pareto": [
+    [
+      3,
+      3,
+      "north,north,south"
+    ],
+    [
+      4,
+      2,
+      "north,wait,wait,north"
+    ]
+  ],
+  "tightHasSolution": false
+}

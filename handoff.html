@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Inertia Dial · 交接续跑 390px</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"></head>
+<body class="narrow-body"><main class="shell narrow-shell">
+<header class="narrow-header"><p>Handoff · 390px</p><h1>工单交接续跑</h1></header>
+<section class="hand-card">
+  <div class="bar"><label class="file">加载第一追加推原件 <input id="ho-open" type="file" accept=".json,application/json"></label><button id="ho-csv">Export CSV</button><button id="ho-save">Save motion</button></div>
+  <p id="ho-route" class="ho-route">未指定路线（URL 需带 ?route=fastest 或 ?route=frugal）。</p>
+  <p id="ho-verify" class="ho-verify" role="status" aria-live="polite">请先加载普通页在第一追加推后保存的 Inertia Dial 原件。</p>
+  <div class="figures">
+    <div>Tick <output id="t">0</output></div><div>World position <output id="world">—</output></div>
+    <div>Dial position <output id="local">—</output></div><div>World velocity <output id="v">—</output></div>
+  </div>
+  <canvas id="dial" width="312" height="312" aria-label="Actual inertial puck on a rotating dial"></canvas>
+  <div class="dpad" aria-label="Impulse directions"><button data-command="north">North</button><button data-command="west">West</button><button data-command="wait">Drift</button><button data-command="east">East</button><button data-command="south">South</button></div>
+  <p id="status" role="status" aria-live="polite"></p>
+  <p id="latch">Target latch (1, −2) in dial coordinates.</p>
+  <div class="ho-expect"><h2>工单要求</h2><p id="ho-expect-text">加载原件后显示检查点之后仍需实点的指令。</p></div>
+  <div class="scroll"><table><thead><tr><th>Tick</th><th>Control</th><th>World push</th><th>World position</th><th>Dial position</th></tr></thead><tbody id="journal"></tbody></table></div>
+  <div class="bar ho-sign-bar"><button id="ho-sign" class="sign-button">签收本续单</button></div>
+  <p id="ho-sign-status" class="ho-sign-status" role="status" aria-live="polite"></p>
+</section>
+</main><script type="module" src="src/handoff-ui.mjs"></script></body></html>

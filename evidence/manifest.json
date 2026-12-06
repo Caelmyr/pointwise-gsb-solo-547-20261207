@@ -1,0 +1,311 @@
+{
+  "generatedAt": "2026-12-06T19:36:28+0000",
+  "note": "final seal after REPORT.md wording update",
+  "files": [
+    {
+      "path": "EVIDENCE.json",
+      "bytes": 31578,
+      "sha256": "ea3f73b1eed763fb9f059f8aef612191c502dd358f99f2640248fbe6400a5012"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 17571,
+      "sha256": "9b35cd694cdc41dcd01df9608d8cce36ad0a56d2c07bdeefa7ede1df3b1b231c"
+    },
+    {
+      "path": "catcher/fraud/component-edit.json",
+      "bytes": 1839,
+      "sha256": "a15f48cc64d12e40a57d45c0c691484715cd29349f6540ca746b296a51455a9d"
+    },
+    {
+      "path": "catcher/fraud/covered-supplement.json",
+      "bytes": 1978,
+      "sha256": "c81d7e7cd134972bbdb35e0b8868225629a6f2d3bf39e199a1bed7dd0c488150"
+    },
+    {
+      "path": "catcher/fraud/integrity-results.json",
+      "bytes": 775,
+      "sha256": "35648f1e24aea4a83971bdc8d61024dc30a873b1a0e11839799cd07e724099ec"
+    },
+    {
+      "path": "catcher/fraud/seat-swap.json",
+      "bytes": 1838,
+      "sha256": "bbaedbc9e9a1ae98809884f7cc106b2c8694661a7d3ba68a2df1e4deeae359cc"
+    },
+    {
+      "path": "catcher/reading-x-covered-short.json",
+      "bytes": 1835,
+      "sha256": "d50c825a959966d72cb58f13190c757760b4cc9b29dade0b1a4656d20961adfe"
+    },
+    {
+      "path": "catcher/reading-x-fixed-short.json",
+      "bytes": 1836,
+      "sha256": "6831f345bcc68de1023b2f91acd711441a1800d04bd1095bfc1b1537a6169907"
+    },
+    {
+      "path": "catcher/short-source.json",
+      "bytes": 1197,
+      "sha256": "7c52aef9514510c855d1b0f95270a6aa259883f9f46ccd81f6d952f049f3c5b3"
+    },
+    {
+      "path": "catcher/signoff-fixed-short.json",
+      "bytes": 3065,
+      "sha256": "82ab1e3a90efcd3de93d318c0c2ca45aaa0af9034aa8b6f194437c54821365c6"
+    },
+    {
+      "path": "catcher/three-seat-authoritative.json",
+      "bytes": 2888,
+      "sha256": "6af839095387243f6c72b74babd11c675b8d0a26aa1489bee9281772c78cf7d1"
+    },
+    {
+      "path": "csv/fastest-checkpoint.csv",
+      "bytes": 178,
+      "sha256": "2c0203ed0b47f5efba559d2c76a0e12d29a4f3510987ab03ed3859ad534fd19a"
+    },
+    {
+      "path": "csv/frugal-checkpoint.csv",
+      "bytes": 178,
+      "sha256": "2c0203ed0b47f5efba559d2c76a0e12d29a4f3510987ab03ed3859ad534fd19a"
+    },
+    {
+      "path": "csv/glide-first-beat.csv",
+      "bytes": 148,
+      "sha256": "b68fd962052ea9e00b41fa914207e85644411fd673dd54e945ab039159a22473"
+    },
+    {
+      "path": "csv/route-fastest-full.csv",
+      "bytes": 244,
+      "sha256": "acc0000db2bf4e44336456a4bf2a07db2ac9a441e7c12db3c5cf07ac029449eb"
+    },
+    {
+      "path": "csv/route-frugal-full.csv",
+      "bytes": 261,
+      "sha256": "df59b930fc61e300f35a3c5133a2db5711ad0f163c0a9c337efc51f4369d68f8"
+    },
+    {
+      "path": "csv/short-track.csv",
+      "bytes": 244,
+      "sha256": "acc0000db2bf4e44336456a4bf2a07db2ac9a441e7c12db3c5cf07ac029449eb"
+    },
+    {
+      "path": "csv/slip-first-beat.csv",
+      "bytes": 147,
+      "sha256": "0d530e47ede83a04671def1d0f5339303ae944c2fc7dbba9e61782ff604422f4"
+    },
+    {
+      "path": "integrity.json",
+      "bytes": 1877,
+      "sha256": "bc6e79a3ba50717c6eefaa1c4e9c6a0227fc71a0c03ca94b5c0b56d51c80df6a"
+    },
+    {
+      "path": "logs/integrity_check.mjs.log",
+      "bytes": 883,
+      "sha256": "6f0c82fca271e92fcdf0c84f32fb5e4317a1eb2ce86bfbb86af5d734a582a835"
+    },
+    {
+      "path": "logs/plan_dump.mjs.log",
+      "bytes": 220,
+      "sha256": "1ac5712b20d621fc572aa22c3c891a4dbd4833c2b79b79e90793559544b15058"
+    },
+    {
+      "path": "orders/fastest-checkpoint.json",
+      "bytes": 641,
+      "sha256": "e4dc440e2288c50e64e4a017a4b4bae2a73d11c224207e6d7d0eef37709ec8e4"
+    },
+    {
+      "path": "orders/fastest-completed.json",
+      "bytes": 1197,
+      "sha256": "7c52aef9514510c855d1b0f95270a6aa259883f9f46ccd81f6d952f049f3c5b3"
+    },
+    {
+      "path": "orders/first-beat-comparison.json",
+      "bytes": 1716,
+      "sha256": "0c615555da665efa0e4d4324cf9a53ba1309b2ff7a12742d4ca19150f1f25c3d"
+    },
+    {
+      "path": "orders/frugal-checkpoint.json",
+      "bytes": 641,
+      "sha256": "e4dc440e2288c50e64e4a017a4b4bae2a73d11c224207e6d7d0eef37709ec8e4"
+    },
+    {
+      "path": "orders/frugal-completed.json",
+      "bytes": 1459,
+      "sha256": "f5fcf6e4cc2e1b743b3a07404c01447e4cd964c496eac194d5c81b8e0bfca6dc"
+    },
+    {
+      "path": "orders/opening-original.json",
+      "bytes": 367,
+      "sha256": "1c848bd57dd35ada39a7eac7ee873951b5f81047fe299ade1774a7ed2faf7ef3"
+    },
+    {
+      "path": "orders/plan-normal.json",
+      "bytes": 9041,
+      "sha256": "87be7482f979589fbcf82b264218c6644dd7bcb3218794aacfebc5bc37836067"
+    },
+    {
+      "path": "orders/plan-tight.json",
+      "bytes": 2530,
+      "sha256": "a32e0d9d56e169193bcab1604523fab5d34cc1689d32dc002ec5d06f34225a2a"
+    },
+    {
+      "path": "orders/signoff-fastest.json",
+      "bytes": 955,
+      "sha256": "f658a500be6b3c90b47f58f690f146dc235ad7d5ca419c2dea4c0de4805a48d5"
+    },
+    {
+      "path": "orders/signoff-frugal.json",
+      "bytes": 965,
+      "sha256": "4fb94191756f655163dd29a49fb13e9b0b2c3aa71319fb469310f7341adf7892"
+    },
+    {
+      "path": "orders/work-order-opening-ui.json",
+      "bytes": 366,
+      "sha256": "644d8b79e12a3dbe5f6f7f8ee015267816436876b097096e9829f822f1786915"
+    },
+    {
+      "path": "png/dial-current-glide-beat1.png",
+      "bytes": 13259,
+      "sha256": "59776d6be6e7f19bd43c751c0f98c40592afdd14934c5df7740360066106e04d"
+    },
+    {
+      "path": "png/dial-current-short-latch.png",
+      "bytes": 12901,
+      "sha256": "9eb904bce929afd1bbbc3261b481cb18508b61c50cbc4e9f0d85ac5a729c8564"
+    },
+    {
+      "path": "png/dial-current-slip-beat1.png",
+      "bytes": 13206,
+      "sha256": "dbebe253db8339ac2fc44aeb26f054283eb1a5b39a1f9f9a17a02452de2457d1"
+    },
+    {
+      "path": "png/dial-old-glide.png",
+      "bytes": 13224,
+      "sha256": "2602ab8c2d65717c4c62b9b01bd0ef4bd0c34603ca0c65a016c6a3ed7d512ee7"
+    },
+    {
+      "path": "png/dial-old-slip.png",
+      "bytes": 13224,
+      "sha256": "2602ab8c2d65717c4c62b9b01bd0ef4bd0c34603ca0c65a016c6a3ed7d512ee7"
+    },
+    {
+      "path": "screenshots/catcher-covered-pending-390.png",
+      "bytes": 61557,
+      "sha256": "9642c4dd00075b71aa43fa994588e2e61d30d86480471085caf80c222a36726e"
+    },
+    {
+      "path": "screenshots/catcher-covered-pending-index.png",
+      "bytes": 160851,
+      "sha256": "b5e90ffd4932db4fd66f75b331061465e2f02ef9e7e15aa2bf19dfdf8ebd2e8c"
+    },
+    {
+      "path": "screenshots/catcher-fixed-x-read.png",
+      "bytes": 161715,
+      "sha256": "3c26b7c97e04da5230755f6ae483f7fabcd9030480c7938873bcdefa01754bca"
+    },
+    {
+      "path": "screenshots/catcher-handoff-fixed-accepted-390.png",
+      "bytes": 58102,
+      "sha256": "a6a6ee893b1c3406916235abf81b50615163843836970fab722647531682ca2c"
+    },
+    {
+      "path": "screenshots/catcher-handoff-fixed-signed-390.png",
+      "bytes": 59150,
+      "sha256": "2d750ecea01f3bdde288131cbcf01960b6a0967be86b0dba92fb0fd7c2a11cf6"
+    },
+    {
+      "path": "screenshots/catcher-receipt-reload.png",
+      "bytes": 43067,
+      "sha256": "0739ee9aa93151aabac5473e1128a4bcb64234f50c5d739386159b1d77ac8e30"
+    },
+    {
+      "path": "screenshots/catcher-rotor-frugal-same-q.png",
+      "bytes": 163384,
+      "sha256": "23f772308e9916792dd58251427b91cb38ca671bfdb0ff7d69fb929566a57ec8"
+    },
+    {
+      "path": "screenshots/catcher-three-seat-matrix.png",
+      "bytes": 244424,
+      "sha256": "0f2e760de774a64d011f084278093edf46c24fdb590091b0a1b1d7635ba1233a"
+    },
+    {
+      "path": "screenshots/fraud-component-edit.png",
+      "bytes": 50823,
+      "sha256": "35f179e1b415db0adb6ee3b3dfe88fb9da75082b65bfa8d3d9419896111b7f4c"
+    },
+    {
+      "path": "screenshots/fraud-covered-supplement.png",
+      "bytes": 47558,
+      "sha256": "b7269bb14e27b59bb27c453674635a699ed23e487a8252240ccb1f444db877b0"
+    },
+    {
+      "path": "screenshots/fraud-seat-swap.png",
+      "bytes": 53993,
+      "sha256": "535ecf6f7f756192fdc8d577da5c927c2d7bbc390c550e741c4ea87289e6b60c"
+    },
+    {
+      "path": "screenshots/glide-beat1.png",
+      "bytes": 90200,
+      "sha256": "68d573b20829f441d383d0d35080d55bb8086a7f25bf398c1806727fb6e95fb7"
+    },
+    {
+      "path": "screenshots/handoff-bogus-route-refused.png",
+      "bytes": 50198,
+      "sha256": "aa51bec806b89188d717477abd941a7b6e33059d224481379b32a3b1371f926b"
+    },
+    {
+      "path": "screenshots/handoff-fastest-done-390.png",
+      "bytes": 94800,
+      "sha256": "5a77244a9236ee1cf4ff6634b6cd967648438d60a883303b39d859dc6051d34d"
+    },
+    {
+      "path": "screenshots/handoff-fastest-signed-390.png",
+      "bytes": 58434,
+      "sha256": "395e22eda484afe2d9b26d7b31ca78ffa7d17522cb7a199c70086160bb6a470e"
+    },
+    {
+      "path": "screenshots/handoff-frugal-done-390.png",
+      "bytes": 98556,
+      "sha256": "bde5fa2f44744c4c9b57ae60378ae6b67b560b7e9ec8d38d3f47e28d7fa40bc5"
+    },
+    {
+      "path": "screenshots/handoff-frugal-signed-390.png",
+      "bytes": 60326,
+      "sha256": "e9c6c9a53d74380c4fd5df966d45b41cf172f2f3a050cae26a6969aa5ec6a94c"
+    },
+    {
+      "path": "screenshots/short-at-latch.png",
+      "bytes": 224120,
+      "sha256": "518d50b84ab7a8d9b9afc0bf757318aaca9c22b3864cdbb911180a00932b4b95"
+    },
+    {
+      "path": "screenshots/slip-beat1.png",
+      "bytes": 89059,
+      "sha256": "ab01ca75ffdf49435e6643e141c2e373b5c95158036762787623ca05239c8e14"
+    },
+    {
+      "path": "screenshots/wo-fastest-checkpoint-index.png",
+      "bytes": 158229,
+      "sha256": "0794bb7c92bb1b388a3d9496eedebfcf08479af7a40c48c1a08b5c805c96b4dc"
+    },
+    {
+      "path": "screenshots/wo-frugal-checkpoint-index.png",
+      "bytes": 158187,
+      "sha256": "bce748abae7eafcc2440580c989f22e7273752bed734803874ee2eaa90598010"
+    },
+    {
+      "path": "screenshots/wo-normal-restored.png",
+      "bytes": 214954,
+      "sha256": "56cc868bb22ab05780992045c7491bb88c2fdbab374af34f8c0271fbc575bc9d"
+    },
+    {
+      "path": "screenshots/wo-normal-solved.png",
+      "bytes": 219891,
+      "sha256": "d6476c7b4b3f6d39ca8cba117f58fae34312572e86508af8691fcec38b11bb1e"
+    },
+    {
+      "path": "screenshots/wo-tight-no-solution.png",
+      "bytes": 223768,
+      "sha256": "82062e89eb7990881e46f7ecb1abeea3216bcafa5e3b4b108b0532b416e24931"
+    }
+  ]
+}

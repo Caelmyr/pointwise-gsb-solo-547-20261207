@@ -1,0 +1,572 @@
+{
+  "caps": {
+    "maxBeats": 5,
+    "maxPushes": 5
+  },
+  "opening": {
+    "card": "glide",
+    "command": "wait",
+    "tick": 1,
+    "p": [
+      2,
+      0
+    ],
+    "v": [
+      1,
+      0
+    ],
+    "q": [
+      0,
+      -2
+    ],
+    "u": [
+      0,
+      -1
+    ],
+    "stroke": {
+      "t": 1,
+      "command": "wait",
+      "impulse": [
+        0,
+        0
+      ],
+      "p": [
+        2,
+        0
+      ],
+      "v": [
+        1,
+        0
+      ],
+      "q": [
+        0,
+        -2
+      ],
+      "u": [
+        0,
+        -1
+      ]
+    }
+  },
+  "totalEnumerated": 8,
+  "feasible": [
+    {
+      "id": "north|north|south",
+      "commands": [
+        "north",
+        "north",
+        "south"
+      ],
+      "sequence": "北 N → 北 N → 南 S",
+      "beats": 3,
+      "pushes": 3,
+      "empty": 0,
+      "firstArrivalTick": 4,
+      "end": {
+        "t": 4,
+        "p": [
+          1,
+          -2
+        ],
+        "v": [
+          -1,
+          -1
+        ],
+        "q": [
+          1,
+          -2
+        ],
+        "u": [
+          -1,
+          -1
+        ]
+      },
+      "badges": [
+        "fastest",
+        "pareto",
+        "feasible"
+      ]
+    },
+    {
+      "id": "north|wait|wait|north",
+      "commands": [
+        "north",
+        "wait",
+        "wait",
+        "north"
+      ],
+      "sequence": "北 N → 空拍 · 漂移 → 空拍 · 漂移 → 北 N",
+      "beats": 4,
+      "pushes": 2,
+      "empty": 2,
+      "firstArrivalTick": 5,
+      "end": {
+        "t": 5,
+        "p": [
+          2,
+          1
+        ],
+        "v": [
+          0,
+          1
+        ],
+        "q": [
+          1,
+          -2
+        ],
+        "u": [
+          1,
+          0
+        ]
+      },
+      "badges": [
+        "frugal",
+        "pareto",
+        "feasible"
+      ]
+    },
+    {
+      "id": "north|south|east|wait",
+      "commands": [
+        "north",
+        "south",
+        "east",
+        "wait"
+      ],
+      "sequence": "北 N → 南 S → 东 E → 空拍 · 漂移",
+      "beats": 4,
+      "pushes": 3,
+      "empty": 1,
+      "firstArrivalTick": 5,
+      "end": {
+        "t": 5,
+        "p": [
+          2,
+          1
+        ],
+        "v": [
+          0,
+          0
+        ],
+        "q": [
+          1,
+          -2
+        ],
+        "u": [
+          0,
+          0
+        ]
+      },
+      "badges": [
+        "feasible"
+      ]
+    },
+    {
+      "id": "north|wait|west|south",
+      "commands": [
+        "north",
+        "wait",
+        "west",
+        "south"
+      ],
+      "sequence": "北 N → 空拍 · 漂移 → 西 W → 南 S",
+      "beats": 4,
+      "pushes": 3,
+      "empty": 1,
+      "firstArrivalTick": 5,
+      "end": {
+        "t": 5,
+        "p": [
+          2,
+          1
+        ],
+        "v": [
+          0,
+          0
+        ],
+        "q": [
+          1,
+          -2
+        ],
+        "u": [
+          0,
+          0
+        ]
+      },
+      "badges": [
+        "feasible"
+      ]
+    },
+    {
+      "id": "north|wait|south|north|wait",
+      "commands": [
+        "north",
+        "wait",
+        "south",
+        "north",
+        "wait"
+      ],
+      "sequence": "北 N → 空拍 · 漂移 → 南 S → 北 N → 空拍 · 漂移",
+      "beats": 5,
+      "pushes": 3,
+      "empty": 2,
+      "firstArrivalTick": 6,
+      "end": {
+        "t": 6,
+        "p": [
+          -1,
+          2
+        ],
+        "v": [
+          -1,
+          1
+        ],
+        "q": [
+          1,
+          -2
+        ],
+        "u": [
+          1,
+          -1
+        ]
+      },
+      "badges": [
+        "feasible"
+      ]
+    },
+    {
+      "id": "north|east|wait|north|south",
+      "commands": [
+        "north",
+        "east",
+        "wait",
+        "north",
+        "south"
+      ],
+      "sequence": "北 N → 东 E → 空拍 · 漂移 → 北 N → 南 S",
+      "beats": 5,
+      "pushes": 4,
+      "empty": 1,
+      "firstArrivalTick": 6,
+      "end": {
+        "t": 6,
+        "p": [
+          -1,
+          2
+        ],
+        "v": [
+          0,
+          1
+        ],
+        "q": [
+          1,
+          -2
+        ],
+        "u": [
+          0,
+          -1
+        ]
+      },
+      "badges": [
+        "feasible"
+      ]
+    },
+    {
+      "id": "north|south|south|south|wait",
+      "commands": [
+        "north",
+        "south",
+        "south",
+        "south",
+        "wait"
+      ],
+      "sequence": "北 N → 南 S → 南 S → 南 S → 空拍 · 漂移",
+      "beats": 5,
+      "pushes": 4,
+      "empty": 1,
+      "firstArrivalTick": 6,
+      "end": {
+        "t": 6,
+        "p": [
+          -1,
+          2
+        ],
+        "v": [
+          -1,
+          0
+        ],
+        "q": [
+          1,
+          -2
+        ],
+        "u": [
+          1,
+          0
+        ]
+      },
+      "badges": [
+        "feasible"
+      ]
+    },
+    {
+      "id": "wait|east|south|north|north",
+      "commands": [
+        "wait",
+        "east",
+        "south",
+        "north",
+        "north"
+      ],
+      "sequence": "空拍 · 漂移 → 东 E → 南 S → 北 N → 北 N",
+      "beats": 5,
+      "pushes": 4,
+      "empty": 1,
+      "firstArrivalTick": 6,
+      "end": {
+        "t": 6,
+        "p": [
+          -1,
+          2
+        ],
+        "v": [
+          -2,
+          1
+        ],
+        "q": [
+          1,
+          -2
+        ],
+        "u": [
+          2,
+          -1
+        ]
+      },
+      "badges": [
+        "feasible"
+      ]
+    }
+  ],
+  "frontier": [
+    {
+      "id": "north|north|south",
+      "commands": [
+        "north",
+        "north",
+        "south"
+      ],
+      "sequence": "北 N → 北 N → 南 S",
+      "beats": 3,
+      "pushes": 3,
+      "empty": 0,
+      "firstArrivalTick": 4,
+      "end": {
+        "t": 4,
+        "p": [
+          1,
+          -2
+        ],
+        "v": [
+          -1,
+          -1
+        ],
+        "q": [
+          1,
+          -2
+        ],
+        "u": [
+          -1,
+          -1
+        ]
+      },
+      "badges": [
+        "fastest",
+        "pareto",
+        "feasible"
+      ]
+    },
+    {
+      "id": "north|wait|wait|north",
+      "commands": [
+        "north",
+        "wait",
+        "wait",
+        "north"
+      ],
+      "sequence": "北 N → 空拍 · 漂移 → 空拍 · 漂移 → 北 N",
+      "beats": 4,
+      "pushes": 2,
+      "empty": 2,
+      "firstArrivalTick": 5,
+      "end": {
+        "t": 5,
+        "p": [
+          2,
+          1
+        ],
+        "v": [
+          0,
+          1
+        ],
+        "q": [
+          1,
+          -2
+        ],
+        "u": [
+          1,
+          0
+        ]
+      },
+      "badges": [
+        "frugal",
+        "pareto",
+        "feasible"
+      ]
+    }
+  ],
+  "fastest": {
+    "id": "north|north|south",
+    "commands": [
+      "north",
+      "north",
+      "south"
+    ],
+    "sequence": "北 N → 北 N → 南 S",
+    "beats": 3,
+    "pushes": 3,
+    "empty": 0,
+    "firstArrivalTick": 4,
+    "end": {
+      "t": 4,
+      "p": [
+        1,
+        -2
+      ],
+      "v": [
+        -1,
+        -1
+      ],
+      "q": [
+        1,
+        -2
+      ],
+      "u": [
+        -1,
+        -1
+      ]
+    },
+    "badges": [
+      "fastest",
+      "pareto",
+      "feasible"
+    ]
+  },
+  "frugal": {
+    "id": "north|wait|wait|north",
+    "commands": [
+      "north",
+      "wait",
+      "wait",
+      "north"
+    ],
+    "sequence": "北 N → 空拍 · 漂移 → 空拍 · 漂移 → 北 N",
+    "beats": 4,
+    "pushes": 2,
+    "empty": 2,
+    "firstArrivalTick": 5,
+    "end": {
+      "t": 5,
+      "p": [
+        2,
+        1
+      ],
+      "v": [
+        0,
+        1
+      ],
+      "q": [
+        1,
+        -2
+      ],
+      "u": [
+        1,
+        0
+      ]
+    },
+    "badges": [
+      "frugal",
+      "pareto",
+      "feasible"
+    ]
+  },
+  "diagnosis": {
+    "beatBottleneck": {
+      "id": "north|north|south",
+      "commands": [
+        "north",
+        "north",
+        "south"
+      ],
+      "sequence": "北 N → 北 N → 南 S",
+      "beats": 3,
+      "pushes": 3,
+      "empty": 0,
+      "firstArrivalTick": 4,
+      "end": {
+        "t": 4,
+        "p": [
+          1,
+          -2
+        ],
+        "v": [
+          -1,
+          -1
+        ],
+        "q": [
+          1,
+          -2
+        ],
+        "u": [
+          -1,
+          -1
+        ]
+      }
+    },
+    "pushBottleneck": {
+      "id": "north|wait|wait|north",
+      "commands": [
+        "north",
+        "wait",
+        "wait",
+        "north"
+      ],
+      "sequence": "北 N → 空拍 · 漂移 → 空拍 · 漂移 → 北 N",
+      "beats": 4,
+      "pushes": 2,
+      "empty": 2,
+      "firstArrivalTick": 5,
+      "end": {
+        "t": 5,
+        "p": [
+          2,
+          1
+        ],
+        "v": [
+          0,
+          1
+        ],
+        "q": [
+          1,
+          -2
+        ],
+        "u": [
+          1,
+          0
+        ]
+      }
+    }
+  },
+  "reasonLines": [
+    "本档共 8 条合法办法，其中 2 条不被支配。"
+  ],
+  "hasSolution": true
+}

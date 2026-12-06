@@ -1,0 +1,54 @@
+{
+  "schema": "Inertia Dial/WorkOrderSign/1",
+  "routeId": "frugal",
+  "routeName": "最省推",
+  "tier": "normal",
+  "caps": {
+    "maxBeats": 5,
+    "maxPushes": 5
+  },
+  "signedAt": "2026-12-06T19:34:21.022Z",
+  "checkpoint": {
+    "archiveSchema": "Inertia Dial/1",
+    "mark": "4e1aa142",
+    "commands": [
+      "wait",
+      "north"
+    ],
+    "ticks": 2
+  },
+  "continuation": {
+    "commands": [
+      "wait",
+      "north",
+      "wait",
+      "wait",
+      "north"
+    ],
+    "appendedBeats": 4,
+    "realPushes": 2,
+    "emptyBeats": 2,
+    "firstArrivalTick": 5,
+    "endpoint": {
+      "tick": 5,
+      "p": [
+        2,
+        1
+      ],
+      "v": [
+        0,
+        1
+      ],
+      "q": [
+        1,
+        -2
+      ],
+      "u": [
+        1,
+        0
+      ]
+    }
+  },
+  "statement": "本续单由 390px 交接页加载第一追加推原件后以真实方向控件跑完，首次真到本盘 (1, −2) 时签收。",
+  "mark": "2e7c1369"
+}

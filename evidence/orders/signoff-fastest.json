@@ -1,0 +1,53 @@
+{
+  "schema": "Inertia Dial/WorkOrderSign/1",
+  "routeId": "fastest",
+  "routeName": "最快",
+  "tier": "normal",
+  "caps": {
+    "maxBeats": 5,
+    "maxPushes": 5
+  },
+  "signedAt": "2026-12-06T19:34:19.806Z",
+  "checkpoint": {
+    "archiveSchema": "Inertia Dial/1",
+    "mark": "4e1aa142",
+    "commands": [
+      "wait",
+      "north"
+    ],
+    "ticks": 2
+  },
+  "continuation": {
+    "commands": [
+      "wait",
+      "north",
+      "north",
+      "south"
+    ],
+    "appendedBeats": 3,
+    "realPushes": 3,
+    "emptyBeats": 0,
+    "firstArrivalTick": 4,
+    "endpoint": {
+      "tick": 4,
+      "p": [
+        1,
+        -2
+      ],
+      "v": [
+        -1,
+        -1
+      ],
+      "q": [
+        1,
+        -2
+      ],
+      "u": [
+        -1,
+        -1
+      ]
+    }
+  },
+  "statement": "本续单由 390px 交接页加载第一追加推原件后以真实方向控件跑完，首次真到本盘 (1, −2) 时签收。",
+  "mark": "e55243e5"
+}

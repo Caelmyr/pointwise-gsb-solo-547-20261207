@@ -1,0 +1,130 @@
+{
+  "caps": {
+    "maxBeats": 3,
+    "maxPushes": 2
+  },
+  "opening": {
+    "card": "glide",
+    "command": "wait",
+    "tick": 1,
+    "p": [
+      2,
+      0
+    ],
+    "v": [
+      1,
+      0
+    ],
+    "q": [
+      0,
+      -2
+    ],
+    "u": [
+      0,
+      -1
+    ],
+    "stroke": {
+      "t": 1,
+      "command": "wait",
+      "impulse": [
+        0,
+        0
+      ],
+      "p": [
+        2,
+        0
+      ],
+      "v": [
+        1,
+        0
+      ],
+      "q": [
+        0,
+        -2
+      ],
+      "u": [
+        0,
+        -1
+      ]
+    }
+  },
+  "totalEnumerated": 1,
+  "feasible": [],
+  "frontier": [],
+  "fastest": null,
+  "frugal": null,
+  "diagnosis": {
+    "beatBottleneck": {
+      "id": "north|north|south",
+      "commands": [
+        "north",
+        "north",
+        "south"
+      ],
+      "sequence": "北 N → 北 N → 南 S",
+      "beats": 3,
+      "pushes": 3,
+      "empty": 0,
+      "firstArrivalTick": 4,
+      "end": {
+        "t": 4,
+        "p": [
+          1,
+          -2
+        ],
+        "v": [
+          -1,
+          -1
+        ],
+        "q": [
+          1,
+          -2
+        ],
+        "u": [
+          -1,
+          -1
+        ]
+      }
+    },
+    "pushBottleneck": {
+      "id": "north|wait|wait|north",
+      "commands": [
+        "north",
+        "wait",
+        "wait",
+        "north"
+      ],
+      "sequence": "北 N → 空拍 · 漂移 → 空拍 · 漂移 → 北 N",
+      "beats": 4,
+      "pushes": 2,
+      "empty": 2,
+      "firstArrivalTick": 5,
+      "end": {
+        "t": 5,
+        "p": [
+          2,
+          1
+        ],
+        "v": [
+          0,
+          1
+        ],
+        "q": [
+          1,
+          -2
+        ],
+        "u": [
+          1,
+          0
+        ]
+      }
+    }
+  },
+  "reasonLines": [
+    "本档上限为追加 ≤ 3 拍且真实非空推 ≤ 2 推：枚举实盘全部合法动作后没有同时满足两限、且首次真到 (1, −2) 的办法。",
+    "拍数瓶颈：在 ≤ 3 拍内唯一/最短的到盘办法是「北 N → 北 N → 南 S」，追加 3 拍，但含 3 次真实非空推，超过 2 推上限。",
+    "推数瓶颈：最省推办法「北 N → 空拍 · 漂移 → 空拍 · 漂移 → 北 N」只用 2 次非空推，但需要追加 4 拍，超过 3 拍上限。",
+    "两条 Pareto 边界点分别是 (追加 3 拍, 3 推) 与 (追加 4 拍, 2 推)，上限矩形 (3 拍, 2 推) 不包含任何边界点，故收紧档无合法解；普通档 (5, 5) 保留可用。"
+  ],
+  "hasSolution": false
+}

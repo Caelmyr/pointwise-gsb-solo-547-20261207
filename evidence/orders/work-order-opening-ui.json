@@ -1,0 +1,31 @@
+{
+  "schema": "Inertia Dial/1",
+  "card": "glide",
+  "strokes": [
+    {
+      "t": 1,
+      "command": "wait",
+      "impulse": [
+        0,
+        0
+      ],
+      "p": [
+        2,
+        0
+      ],
+      "v": [
+        1,
+        0
+      ],
+      "q": [
+        0,
+        -2
+      ],
+      "u": [
+        0,
+        -1
+      ]
+    }
+  ],
+  "mark": "44316cf8"
+}

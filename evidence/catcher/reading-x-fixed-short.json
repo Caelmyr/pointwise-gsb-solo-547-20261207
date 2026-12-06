@@ -1,0 +1,130 @@
+{
+  "schema": "Inertia Dial/ReadingOrder/1",
+  "kind": "first-read",
+  "id": "RO-d25a98e0",
+  "createdAt": "2026-12-06T19:34:23.955Z",
+  "limit": 1.25,
+  "seat": {
+    "id": "fixed",
+    "label": "固定夹座",
+    "omega": 0,
+    "blockedAxis": null
+  },
+  "source": {
+    "schema": "Inertia Dial/1",
+    "card": "glide",
+    "strokes": [
+      {
+        "t": 1,
+        "command": "wait",
+        "impulse": [
+          0,
+          0
+        ],
+        "p": [
+          2,
+          0
+        ],
+        "v": [
+          1,
+          0
+        ],
+        "q": [
+          0,
+          -2
+        ],
+        "u": [
+          0,
+          -1
+        ]
+      },
+      {
+        "t": 2,
+        "command": "north",
+        "impulse": [
+          -1,
+          0
+        ],
+        "p": [
+          2,
+          0
+        ],
+        "v": [
+          0,
+          0
+        ],
+        "q": [
+          -2,
+          0
+        ],
+        "u": [
+          0,
+          0
+        ]
+      },
+      {
+        "t": 3,
+        "command": "north",
+        "impulse": [
+          0,
+          -1
+        ],
+        "p": [
+          2,
+          -1
+        ],
+        "v": [
+          0,
+          -1
+        ],
+        "q": [
+          1,
+          2
+        ],
+        "u": [
+          1,
+          0
+        ]
+      },
+      {
+        "t": 4,
+        "command": "south",
+        "impulse": [
+          -1,
+          0
+        ],
+        "p": [
+          1,
+          -2
+        ],
+        "v": [
+          -1,
+          -1
+        ],
+        "q": [
+          1,
+          -2
+        ],
+        "u": [
+          -1,
+          -1
+        ]
+      }
+    ],
+    "mark": "483296db"
+  },
+  "firstRead": {
+    "axis": 0,
+    "value": -1,
+    "q": [
+      1,
+      -2
+    ],
+    "u": [
+      -1,
+      -1
+    ],
+    "omega": 0
+  },
+  "mark": "75d1f8ab"
+}

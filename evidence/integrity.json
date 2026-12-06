@@ -1,0 +1,79 @@
+{
+  "allOk": true,
+  "results": {
+    "genuine": [
+      {
+        "name": "reading-x-fixed-short",
+        "ok": true,
+        "reasons": []
+      },
+      {
+        "name": "reading-x-covered-short",
+        "ok": true,
+        "reasons": []
+      },
+      {
+        "name": "signoff-fixed-short receipt",
+        "ok": true,
+        "reasons": []
+      }
+    ],
+    "fraud": [
+      {
+        "name": "seat-swap-reuse-first-read",
+        "ok": true,
+        "expectedReject": true,
+        "reasons": [
+          "首读分量与实夹座/出件/源轨重算不符：单上 X=-1，实读 X=-2（改一分量或换座沿用都会在此被拒）。",
+          "首读绑定的夹座角速度与实夹座不符。"
+        ]
+      },
+      {
+        "name": "component-edit",
+        "ok": true,
+        "expectedReject": true,
+        "reasons": [
+          "首读分量与实夹座/出件/源轨重算不符：单上 X=-0.25，实读 X=-1（改一分量或换座沿用都会在此被拒）。"
+        ]
+      },
+      {
+        "name": "covered-y-supplement",
+        "ok": true,
+        "expectedReject": true,
+        "reasons": [
+          "罩住的 Y 通道不得用补读数值顶替：罩读未知必须保持待补。"
+        ]
+      }
+    ],
+    "workOrders": [
+      {
+        "name": "signoff-fastest receipt",
+        "ok": true,
+        "reasons": []
+      },
+      {
+        "name": "fastest checkpoint->completed continuity",
+        "ok": true,
+        "counts": {
+          "beats": 3,
+          "pushes": 3,
+          "empty": 0
+        }
+      },
+      {
+        "name": "signoff-frugal receipt",
+        "ok": true,
+        "reasons": []
+      },
+      {
+        "name": "frugal checkpoint->completed continuity",
+        "ok": true,
+        "counts": {
+          "beats": 4,
+          "pushes": 2,
+          "empty": 2
+        }
+      }
+    ]
+  }
+}

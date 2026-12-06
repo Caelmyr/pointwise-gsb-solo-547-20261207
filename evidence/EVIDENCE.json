@@ -1,0 +1,872 @@
+{
+  "checks": [
+    {
+      "name": "old export Glide is a 312px PNG",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "old export Slip is a 312px PNG",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "both cards export the SAME original old contour image",
+      "ok": true,
+      "detail": "2602ab8c2d65 vs 2602ab8c2d65"
+    },
+    {
+      "name": "Glide first beat world/local/velocity",
+      "ok": true,
+      "detail": "{\"t\": \"1\", \"world\": \"(2, 0)\", \"local\": \"(0, -2)\", \"v\": \"(1, 0)\"}"
+    },
+    {
+      "name": "Slip first beat world/local/velocity",
+      "ok": true,
+      "detail": "{\"t\": \"1\", \"world\": \"(1, 1)\", \"local\": \"(1, -1)\", \"v\": \"(0, 1)\"}"
+    },
+    {
+      "name": "first-beat real positions differ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "first-beat real velocities differ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "normal tier lists 8 feasible methods",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "normal tier highlights exactly 2 Pareto rows",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "issue control is enabled for the solved normal tier",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "issuing disables the issue button and enables route runs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fastest: main page reaches first appended-push checkpoint tick 2",
+      "ok": true,
+      "detail": "{\"t\": \"2\", \"world\": \"(2, 0)\", \"local\": \"(-2, 0)\", \"v\": \"(0, 0)\"}"
+    },
+    {
+      "name": "fastest: handoff page viewport is 390px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fastest: checkpoint archive verifies on the 390 page",
+      "ok": true,
+      "detail": "原件校验通过：schema=Inertia Dial/1，mark=4e1aa142，源卡=glide，2 个真实节拍；已从检查点恢复世界/盘轴状态。"
+    },
+    {
+      "name": "fastest: real-control continuation first-arrives at dial (1,-2)",
+      "ok": true,
+      "detail": "{\"t\": \"4\", \"world\": \"(1, -2)\", \"local\": \"(1, -2)\", \"v\": \"(-1, -1)\"}"
+    },
+    {
+      "name": "fastest: sign-off receipt exported with real counts",
+      "ok": true,
+      "detail": "已签收并导出回执 signoff-fastest.json：追加 3 拍 / 真实非空推 3，首次真到 (1, −2) 在 tick 4，检查点 mark=4e1aa142。"
+    },
+    {
+      "name": "frugal: main page reaches first appended-push checkpoint tick 2",
+      "ok": true,
+      "detail": "{\"t\": \"2\", \"world\": \"(2, 0)\", \"local\": \"(-2, 0)\", \"v\": \"(0, 0)\"}"
+    },
+    {
+      "name": "frugal: handoff page viewport is 390px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "frugal: checkpoint archive verifies on the 390 page",
+      "ok": true,
+      "detail": "原件校验通过：schema=Inertia Dial/1，mark=4e1aa142，源卡=glide，2 个真实节拍；已从检查点恢复世界/盘轴状态。"
+    },
+    {
+      "name": "frugal: real-control continuation first-arrives at dial (1,-2)",
+      "ok": true,
+      "detail": "{\"t\": \"5\", \"world\": \"(2, 1)\", \"local\": \"(1, -2)\", \"v\": \"(0, 1)\"}"
+    },
+    {
+      "name": "frugal: sign-off receipt exported with real counts",
+      "ok": true,
+      "detail": "已签收并导出回执 signoff-frugal.json：追加 4 拍 / 真实非空推 2，首次真到 (1, −2) 在 tick 5，检查点 mark=4e1aa142。"
+    },
+    {
+      "name": "both routes share the identical genuine first-push original bytes",
+      "ok": true,
+      "detail": "e4dc440e2288 vs e4dc440e2288"
+    },
+    {
+      "name": "unknown route sign-off is refused with no receipt download",
+      "ok": true,
+      "detail": "签收被拒：未知或未签发的办法：bogus"
+    },
+    {
+      "name": "tight reason names the 3-beat bottleneck needing 3 pushes",
+      "ok": true,
+      "detail": "本档上限为追加 ≤ 3 拍且真实非空推 ≤ 2 推：枚举实盘全部合法动作后没有同时满足两限、且首次真到 (1, −2) 的办法。 拍数瓶颈：在 ≤ 3 拍内唯一/最短的到盘办法是「北 N → 北 N → 南 S」，追加 3 拍，但含 3 次真实非空推，超过 2 推上限。 推数瓶颈：最省推办法「北 N → 空拍 · 漂移 → 空拍 · 漂移 → 北 N」只用 2 次非空推，但需要追加 4 拍，超过 3 拍上限。 两条 Pareto 边界点分别是 (追加 3 拍, 3 推) 与 (追加 4 拍, 2 推)，上限矩形 (3 拍, 2 推) 不包含任何边界点，故收紧档无合法解；普通档 (5, 5) 保"
+    },
+    {
+      "name": "tight reason names the 2-push bottleneck needing 4 beats",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tight reason cites the two Pareto points and keeps normal tier",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tight tier disables 开续单",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tight tier disables both route run controls",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tight tier disables handoff links",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "normal first tier remains available after tightening",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "short piece really arrives at latch tick 4",
+      "ok": true,
+      "detail": "{\"t\": \"4\", \"world\": \"(1, -2)\", \"local\": \"(1, -2)\", \"v\": \"(-1, -1)\"}"
+    },
+    {
+      "name": "matrix has three seat rows",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fixed short row reads 0-ish? no: (-1,-1) acceptable",
+      "ok": true,
+      "detail": "固定夹座\t0\t-1\t-1\t可接（均 ≤ 1.25）"
+    },
+    {
+      "name": "rotor short row is (-2,-1.5) rejected",
+      "ok": true,
+      "detail": "实转夹座\t0.5\t-2\t-1.5\t不可接（超 1.25）"
+    },
+    {
+      "name": "covered short row keeps Y pending",
+      "ok": true,
+      "detail": "罩覆夹座\t0\t-1\t待补（罩）\t未知 · 待补"
+    },
+    {
+      "name": "real fixed X read is -1 with binding detail",
+      "ok": true,
+      "detail": "Relative X: -1 (q=(1, -2), u=(-1, -1), ω=0)"
+    },
+    {
+      "name": "X-first save button produced the reading order",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rotor short X=-2",
+      "ok": true,
+      "detail": "Relative X: -2 (q=(1, -2), u=(-1, -1), ω=0.5)"
+    },
+    {
+      "name": "rotor short Y=-1.5",
+      "ok": true,
+      "detail": "Relative Y: -1.5 (q=(1, -2), u=(-1, -1), ω=0.5)"
+    },
+    {
+      "name": "covered X reads -1",
+      "ok": true,
+      "detail": "Relative X: -1 (q=(1, -2), u=(-1, -1), ω=0)"
+    },
+    {
+      "name": "covered Y is genuinely pending (null, not fabricated)",
+      "ok": true,
+      "detail": "Covered · pending"
+    },
+    {
+      "name": "covered X first-read order saved (Y still absent)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "frugal completed archive reopens on ordinary page at tick 5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rotor frugal X=0 at same q",
+      "ok": true,
+      "detail": "Relative X: 0 (q=(1, -2), u=(1, 0), ω=0.5)"
+    },
+    {
+      "name": "rotor frugal Y=-0.5 at same q (differs from short -1.5)",
+      "ok": true,
+      "detail": "Relative Y: -0.5 (q=(1, -2), u=(1, 0), ω=0.5)"
+    },
+    {
+      "name": "catcher handoff viewport is 390px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "catcher page verifies the X-first original bindings",
+      "ok": true,
+      "detail": "首读原单校验通过：固定夹座（ω=0）；源轨标记 483296db；首读 X=-1（q=(1, -2)，u=(-1, -1)）。"
+    },
+    {
+      "name": "catcher page binds the same seat and Y axis",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "second page really reads Y=-1",
+      "ok": true,
+      "detail": "Relative Y: -1 (q=(1, -2), u=(-1, -1), ω=0)"
+    },
+    {
+      "name": "judgment accepts both axes within 1.25",
+      "ok": true,
+      "detail": "X=-1，Y=-1｜|X|=1，|Y|=1｜限 1.25｜两向绝对值 1、1 均 ≤ 1.25，可以接收。"
+    },
+    {
+      "name": "catcher sign-off receipt downloaded",
+      "ok": true,
+      "detail": "已签收并导出回执 reading-signoff-fixed.json（mark=7f855dfa）。"
+    },
+    {
+      "name": "genuine catcher receipt reloads and verifies",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "covered X order verifies on handoff page",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "covered Y read on second page is pending",
+      "ok": true,
+      "detail": "Covered · pending（罩读未知，保持待补）"
+    },
+    {
+      "name": "covered judgment stays pending and sign is forbidden",
+      "ok": true,
+      "detail": "Y 向被罩：罩读未知，保持待补，不能填或签。"
+    },
+    {
+      "name": "all genuine documents and work-order continuations verify",
+      "ok": true,
+      "detail": "{\"genuine\": [{\"name\": \"reading-x-fixed-short\", \"ok\": true, \"reasons\": []}, {\"name\": \"reading-x-covered-short\", \"ok\": true, \"reasons\": []}, {\"name\": \"signoff-fixed-short receipt\", \"ok\": true, \"reasons\": []}], \"fraud\": [{\"name\": \"seat-swap-reuse-first-read\", \"ok\": true, \"expectedReject\": true, \"reasons\": [\"首读分量与实夹座/出件/源轨重算不符：单上 X=-1，实读 X=-2（改一分量或换座沿用都会在此被拒）。\", \"首读绑定的夹座角速度与实夹座不符。\"]}, {\"name\": \"component-edit\", \"ok\": true, \"expectedReject\": true, \"reasons\": [\"首读分量与实夹座/出件/源轨重算不符：单上 X=-0.25，实读 X=-1（改一分量或换座沿用都会在此被拒）。\"]}, {\"name\": \"covered-y-supplement\", \"ok\": true, \"expectedReject\": true, \"reasons\": "
+    },
+    {
+      "name": "all three semantic fraud cases are rejected by the verifier",
+      "ok": true,
+      "detail": "[{\"name\": \"seat-swap-reuse-first-read\", \"ok\": true, \"expectedReject\": true, \"reasons\": [\"首读分量与实夹座/出件/源轨重算不符：单上 X=-1，实读 X=-2（改一分量或换座沿用都会在此被拒）。\", \"首读绑定的夹座角速度与实夹座不符。\"]}, {\"name\": \"component-edit\", \"ok\": true, \"expectedReject\": true, \"reasons\": [\"首读分量与实夹座/出件/源轨重算不符：单上 X=-0.25，实读 X=-1（改一分量或换座沿用都会在此被拒）。\"]}, {\"name\": \"covered-y-supplement\", \"ok\": true, \"expectedReject\": true, \"reasons\": [\"罩住的 Y 通道不得用补读数值顶替：罩读未知必须保持待补。\"]}]"
+    },
+    {
+      "name": "UI rejects fraud case seat-swap",
+      "ok": true,
+      "detail": "原单校验拒绝：\n· 首读分量与实夹座/出件/源轨重算不符：单上 X=-1，实读 X=-2（改一分量或换座沿用都会在此被拒）。\n· 首读绑定的夹座角速度与实夹座不符。"
+    },
+    {
+      "name": "UI locks read/sign after seat-swap rejection",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "UI rejects fraud case component-edit",
+      "ok": true,
+      "detail": "原单校验拒绝：\n· 首读分量与实夹座/出件/源轨重算不符：单上 X=-0.25，实读 X=-1（改一分量或换座沿用都会在此被拒）。"
+    },
+    {
+      "name": "UI locks read/sign after component-edit rejection",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "UI rejects fraud case covered-supplement",
+      "ok": true,
+      "detail": "原单校验拒绝：\n· 罩住的 Y 通道不得用补读数值顶替：罩读未知必须保持待补。"
+    },
+    {
+      "name": "UI locks read/sign after covered-supplement rejection",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no uncaught page errors during the whole evidence run",
+      "ok": true,
+      "detail": "[]"
+    }
+  ],
+  "artifacts": [
+    {
+      "dest": "png/dial-old-glide.png",
+      "kind": "download",
+      "bytes": 13224,
+      "sha256": "2602ab8c2d65717c4c62b9b01bd0ef4bd0c34603ca0c65a016c6a3ed7d512ee7",
+      "suggested": "dial-old.png"
+    },
+    {
+      "dest": "screenshots/glide-beat1.png",
+      "kind": "screenshot",
+      "bytes": 90200,
+      "sha256": "68d573b20829f441d383d0d35080d55bb8086a7f25bf398c1806727fb6e95fb7"
+    },
+    {
+      "dest": "png/dial-current-glide-beat1.png",
+      "kind": "download",
+      "bytes": 13259,
+      "sha256": "59776d6be6e7f19bd43c751c0f98c40592afdd14934c5df7740360066106e04d",
+      "suggested": "dial-current.png"
+    },
+    {
+      "dest": "csv/glide-first-beat.csv",
+      "kind": "download",
+      "bytes": 148,
+      "sha256": "b68fd962052ea9e00b41fa914207e85644411fd673dd54e945ab039159a22473",
+      "suggested": "dial-motion.csv"
+    },
+    {
+      "dest": "png/dial-old-slip.png",
+      "kind": "download",
+      "bytes": 13224,
+      "sha256": "2602ab8c2d65717c4c62b9b01bd0ef4bd0c34603ca0c65a016c6a3ed7d512ee7",
+      "suggested": "dial-old.png"
+    },
+    {
+      "dest": "screenshots/slip-beat1.png",
+      "kind": "screenshot",
+      "bytes": 89059,
+      "sha256": "ab01ca75ffdf49435e6643e141c2e373b5c95158036762787623ca05239c8e14"
+    },
+    {
+      "dest": "png/dial-current-slip-beat1.png",
+      "kind": "download",
+      "bytes": 13206,
+      "sha256": "dbebe253db8339ac2fc44aeb26f054283eb1a5b39a1f9f9a17a02452de2457d1",
+      "suggested": "dial-current.png"
+    },
+    {
+      "dest": "csv/slip-first-beat.csv",
+      "kind": "download",
+      "bytes": 147,
+      "sha256": "0d530e47ede83a04671def1d0f5339303ae944c2fc7dbba9e61782ff604422f4",
+      "suggested": "dial-motion.csv"
+    },
+    {
+      "dest": "orders/work-order-opening-ui.json",
+      "kind": "download",
+      "bytes": 366,
+      "sha256": "644d8b79e12a3dbe5f6f7f8ee015267816436876b097096e9829f822f1786915",
+      "suggested": "work-order-opening-glide-first-empty.json"
+    },
+    {
+      "dest": "screenshots/wo-normal-solved.png",
+      "kind": "screenshot",
+      "bytes": 219891,
+      "sha256": "d6476c7b4b3f6d39ca8cba117f58fae34312572e86508af8691fcec38b11bb1e"
+    },
+    {
+      "dest": "screenshots/wo-fastest-checkpoint-index.png",
+      "kind": "screenshot",
+      "bytes": 158229,
+      "sha256": "0794bb7c92bb1b388a3d9496eedebfcf08479af7a40c48c1a08b5c805c96b4dc"
+    },
+    {
+      "dest": "orders/fastest-checkpoint.json",
+      "kind": "download",
+      "bytes": 641,
+      "sha256": "e4dc440e2288c50e64e4a017a4b4bae2a73d11c224207e6d7d0eef37709ec8e4",
+      "suggested": "dial-record.json"
+    },
+    {
+      "dest": "csv/fastest-checkpoint.csv",
+      "kind": "download",
+      "bytes": 178,
+      "sha256": "2c0203ed0b47f5efba559d2c76a0e12d29a4f3510987ab03ed3859ad534fd19a",
+      "suggested": "dial-motion.csv"
+    },
+    {
+      "dest": "screenshots/handoff-fastest-done-390.png",
+      "kind": "screenshot",
+      "bytes": 94800,
+      "sha256": "5a77244a9236ee1cf4ff6634b6cd967648438d60a883303b39d859dc6051d34d"
+    },
+    {
+      "dest": "csv/route-fastest-full.csv",
+      "kind": "download",
+      "bytes": 244,
+      "sha256": "acc0000db2bf4e44336456a4bf2a07db2ac9a441e7c12db3c5cf07ac029449eb",
+      "suggested": "handoff-motion.csv"
+    },
+    {
+      "dest": "orders/fastest-completed.json",
+      "kind": "download",
+      "bytes": 1197,
+      "sha256": "7c52aef9514510c855d1b0f95270a6aa259883f9f46ccd81f6d952f049f3c5b3",
+      "suggested": "handoff-record.json"
+    },
+    {
+      "dest": "orders/signoff-fastest.json",
+      "kind": "download",
+      "bytes": 955,
+      "sha256": "f658a500be6b3c90b47f58f690f146dc235ad7d5ca419c2dea4c0de4805a48d5",
+      "suggested": "signoff-fastest.json"
+    },
+    {
+      "dest": "screenshots/handoff-fastest-signed-390.png",
+      "kind": "screenshot",
+      "bytes": 58434,
+      "sha256": "395e22eda484afe2d9b26d7b31ca78ffa7d17522cb7a199c70086160bb6a470e"
+    },
+    {
+      "dest": "screenshots/wo-frugal-checkpoint-index.png",
+      "kind": "screenshot",
+      "bytes": 158187,
+      "sha256": "bce748abae7eafcc2440580c989f22e7273752bed734803874ee2eaa90598010"
+    },
+    {
+      "dest": "orders/frugal-checkpoint.json",
+      "kind": "download",
+      "bytes": 641,
+      "sha256": "e4dc440e2288c50e64e4a017a4b4bae2a73d11c224207e6d7d0eef37709ec8e4",
+      "suggested": "dial-record.json"
+    },
+    {
+      "dest": "csv/frugal-checkpoint.csv",
+      "kind": "download",
+      "bytes": 178,
+      "sha256": "2c0203ed0b47f5efba559d2c76a0e12d29a4f3510987ab03ed3859ad534fd19a",
+      "suggested": "dial-motion.csv"
+    },
+    {
+      "dest": "screenshots/handoff-frugal-done-390.png",
+      "kind": "screenshot",
+      "bytes": 98556,
+      "sha256": "bde5fa2f44744c4c9b57ae60378ae6b67b560b7e9ec8d38d3f47e28d7fa40bc5"
+    },
+    {
+      "dest": "csv/route-frugal-full.csv",
+      "kind": "download",
+      "bytes": 261,
+      "sha256": "df59b930fc61e300f35a3c5133a2db5711ad0f163c0a9c337efc51f4369d68f8",
+      "suggested": "handoff-motion.csv"
+    },
+    {
+      "dest": "orders/frugal-completed.json",
+      "kind": "download",
+      "bytes": 1459,
+      "sha256": "f5fcf6e4cc2e1b743b3a07404c01447e4cd964c496eac194d5c81b8e0bfca6dc",
+      "suggested": "handoff-record.json"
+    },
+    {
+      "dest": "orders/signoff-frugal.json",
+      "kind": "download",
+      "bytes": 965,
+      "sha256": "4fb94191756f655163dd29a49fb13e9b0b2c3aa71319fb469310f7341adf7892",
+      "suggested": "signoff-frugal.json"
+    },
+    {
+      "dest": "screenshots/handoff-frugal-signed-390.png",
+      "kind": "screenshot",
+      "bytes": 60326,
+      "sha256": "e9c6c9a53d74380c4fd5df966d45b41cf172f2f3a050cae26a6969aa5ec6a94c"
+    },
+    {
+      "dest": "screenshots/handoff-bogus-route-refused.png",
+      "kind": "screenshot",
+      "bytes": 50198,
+      "sha256": "aa51bec806b89188d717477abd941a7b6e33059d224481379b32a3b1371f926b"
+    },
+    {
+      "dest": "screenshots/wo-tight-no-solution.png",
+      "kind": "screenshot",
+      "bytes": 223768,
+      "sha256": "82062e89eb7990881e46f7ecb1abeea3216bcafa5e3b4b108b0532b416e24931"
+    },
+    {
+      "dest": "screenshots/wo-normal-restored.png",
+      "kind": "screenshot",
+      "bytes": 214954,
+      "sha256": "56cc868bb22ab05780992045c7491bb88c2fdbab374af34f8c0271fbc575bc9d"
+    },
+    {
+      "dest": "screenshots/short-at-latch.png",
+      "kind": "screenshot",
+      "bytes": 224120,
+      "sha256": "518d50b84ab7a8d9b9afc0bf757318aaca9c22b3864cdbb911180a00932b4b95"
+    },
+    {
+      "dest": "csv/short-track.csv",
+      "kind": "download",
+      "bytes": 244,
+      "sha256": "acc0000db2bf4e44336456a4bf2a07db2ac9a441e7c12db3c5cf07ac029449eb",
+      "suggested": "dial-motion.csv"
+    },
+    {
+      "dest": "catcher/short-source.json",
+      "kind": "download",
+      "bytes": 1197,
+      "sha256": "7c52aef9514510c855d1b0f95270a6aa259883f9f46ccd81f6d952f049f3c5b3",
+      "suggested": "dial-record.json"
+    },
+    {
+      "dest": "png/dial-current-short-latch.png",
+      "kind": "download",
+      "bytes": 12901,
+      "sha256": "9eb904bce929afd1bbbc3261b481cb18508b61c50cbc4e9f0d85ac5a729c8564",
+      "suggested": "dial-current.png"
+    },
+    {
+      "dest": "screenshots/catcher-three-seat-matrix.png",
+      "kind": "screenshot",
+      "bytes": 244424,
+      "sha256": "0f2e760de774a64d011f084278093edf46c24fdb590091b0a1b1d7635ba1233a"
+    },
+    {
+      "dest": "screenshots/catcher-fixed-x-read.png",
+      "kind": "screenshot",
+      "bytes": 161715,
+      "sha256": "3c26b7c97e04da5230755f6ae483f7fabcd9030480c7938873bcdefa01754bca"
+    },
+    {
+      "dest": "catcher/reading-x-fixed-short.json",
+      "kind": "download",
+      "bytes": 1836,
+      "sha256": "6831f345bcc68de1023b2f91acd711441a1800d04bd1095bfc1b1537a6169907",
+      "suggested": "reading-x-first-fixed.json"
+    },
+    {
+      "dest": "screenshots/catcher-covered-pending-index.png",
+      "kind": "screenshot",
+      "bytes": 160851,
+      "sha256": "b5e90ffd4932db4fd66f75b331061465e2f02ef9e7e15aa2bf19dfdf8ebd2e8c"
+    },
+    {
+      "dest": "catcher/reading-x-covered-short.json",
+      "kind": "download",
+      "bytes": 1835,
+      "sha256": "d50c825a959966d72cb58f13190c757760b4cc9b29dade0b1a4656d20961adfe",
+      "suggested": "reading-x-first-covered.json"
+    },
+    {
+      "dest": "screenshots/catcher-rotor-frugal-same-q.png",
+      "kind": "screenshot",
+      "bytes": 163384,
+      "sha256": "23f772308e9916792dd58251427b91cb38ca671bfdb0ff7d69fb929566a57ec8"
+    },
+    {
+      "dest": "screenshots/catcher-handoff-fixed-accepted-390.png",
+      "kind": "screenshot",
+      "bytes": 58102,
+      "sha256": "a6a6ee893b1c3406916235abf81b50615163843836970fab722647531682ca2c"
+    },
+    {
+      "dest": "catcher/signoff-fixed-short.json",
+      "kind": "download",
+      "bytes": 3065,
+      "sha256": "82ab1e3a90efcd3de93d318c0c2ca45aaa0af9034aa8b6f194437c54821365c6",
+      "suggested": "reading-signoff-fixed.json"
+    },
+    {
+      "dest": "screenshots/catcher-handoff-fixed-signed-390.png",
+      "kind": "screenshot",
+      "bytes": 59150,
+      "sha256": "2d750ecea01f3bdde288131cbcf01960b6a0967be86b0dba92fb0fd7c2a11cf6"
+    },
+    {
+      "dest": "screenshots/catcher-receipt-reload.png",
+      "kind": "screenshot",
+      "bytes": 43067,
+      "sha256": "0739ee9aa93151aabac5473e1128a4bcb64234f50c5d739386159b1d77ac8e30"
+    },
+    {
+      "dest": "screenshots/catcher-covered-pending-390.png",
+      "kind": "screenshot",
+      "bytes": 61557,
+      "sha256": "9642c4dd00075b71aa43fa994588e2e61d30d86480471085caf80c222a36726e"
+    },
+    {
+      "dest": "screenshots/fraud-seat-swap.png",
+      "kind": "screenshot",
+      "bytes": 53993,
+      "sha256": "535ecf6f7f756192fdc8d577da5c927c2d7bbc390c550e741c4ea87289e6b60c"
+    },
+    {
+      "dest": "screenshots/fraud-component-edit.png",
+      "kind": "screenshot",
+      "bytes": 50823,
+      "sha256": "35f179e1b415db0adb6ee3b3dfe88fb9da75082b65bfa8d3d9419896111b7f4c"
+    },
+    {
+      "dest": "screenshots/fraud-covered-supplement.png",
+      "kind": "screenshot",
+      "bytes": 47558,
+      "sha256": "b7269bb14e27b59bb27c453674635a699ed23e487a8252240ccb1f444db877b0"
+    }
+  ],
+  "pageErrors": [],
+  "logs": {
+    "planDump": "{\n  \"out\": \"/workspace/evidence\",\n  \"normalPlans\": 8,\n  \"pareto\": [\n    [\n      3,\n      3,\n      \"north,north,south\"\n    ],\n    [\n      4,\n      2,\n      \"north,wait,wait,north\"\n    ]\n  ],\n  \"tightHasSolution\": false\n}\n",
+    "integrity": "PASS  genuine / reading-x-fixed-short :: \nPASS  genuine / reading-x-covered-short :: \nPASS  genuine / signoff-fixed-short receipt :: \nPASS  workOrders / signoff-fastest receipt :: \nPASS  workOrders / fastest checkpoint->completed continuity\nPASS  workOrders / signoff-frugal receipt :: \nPASS  workOrders / frugal checkpoint->completed continuity\nPASS  fraud / seat-swap-reuse-first-read :: 首读分量与实夹座/出件/源轨重算不符：单上 X=-1，实读 X=-2（改一分量或换座沿用都会在此被拒）。 | 首读绑定的夹座角速度与实夹座不符。\nPASS  fraud / component-edit :: 首读分量与实夹座/出件/源轨重算不符：单上 X=-0.25，实读 X=-1（改一分量或换座沿用都会在此被拒）。\nPASS  fraud / covered-y-supplement :: 罩住的 Y 通道不得用补读数值顶替：罩读未知必须保持待补。\n\nINTEGRITY ALL_OK\n"
+  },
+  "scenario1": {
+    "glide": {
+      "t": "1",
+      "world": "(2, 0)",
+      "local": "(0, -2)",
+      "v": "(1, 0)"
+    },
+    "slip": {
+      "t": "1",
+      "world": "(1, 1)",
+      "local": "(1, -1)",
+      "v": "(0, 1)"
+    },
+    "oldSha": {
+      "glide": "2602ab8c2d65717c4c62b9b01bd0ef4bd0c34603ca0c65a016c6a3ed7d512ee7",
+      "slip": "2602ab8c2d65717c4c62b9b01bd0ef4bd0c34603ca0c65a016c6a3ed7d512ee7"
+    }
+  },
+  "wo_normal_rows": [
+    {
+      "cls": "wo-pareto",
+      "text": "北 N → 北 N → 南 S\t3\t3\t4\t最快不被支配",
+      "commands": "north,north,south"
+    },
+    {
+      "cls": "wo-pareto",
+      "text": "北 N → 空拍 · 漂移 → 空拍 · 漂移 → 北 N\t4\t2\t5\t最省推不被支配",
+      "commands": "north,wait,wait,north"
+    },
+    {
+      "cls": "",
+      "text": "北 N → 南 S → 东 E → 空拍 · 漂移\t4\t3\t5\t",
+      "commands": "north,south,east,wait"
+    },
+    {
+      "cls": "",
+      "text": "北 N → 空拍 · 漂移 → 西 W → 南 S\t4\t3\t5\t",
+      "commands": "north,wait,west,south"
+    },
+    {
+      "cls": "",
+      "text": "北 N → 空拍 · 漂移 → 南 S → 北 N → 空拍 · 漂移\t5\t3\t6\t",
+      "commands": "north,wait,south,north,wait"
+    },
+    {
+      "cls": "",
+      "text": "北 N → 东 E → 空拍 · 漂移 → 北 N → 南 S\t5\t4\t6\t",
+      "commands": "north,east,wait,north,south"
+    },
+    {
+      "cls": "",
+      "text": "北 N → 南 S → 南 S → 南 S → 空拍 · 漂移\t5\t4\t6\t",
+      "commands": "north,south,south,south,wait"
+    },
+    {
+      "cls": "",
+      "text": "空拍 · 漂移 → 东 E → 南 S → 北 N → 北 N\t5\t4\t6\t",
+      "commands": "wait,east,south,north,north"
+    }
+  ],
+  "scenario2_fastest": {
+    "checkpointFigures": {
+      "t": "2",
+      "world": "(2, 0)",
+      "local": "(-2, 0)",
+      "v": "(0, 0)"
+    },
+    "finalFigures": {
+      "t": "4",
+      "world": "(1, -2)",
+      "local": "(1, -2)",
+      "v": "(-1, -1)"
+    },
+    "expectText": "最快办法：北 N → 北 N → 南 S（追加 3 拍 / 3 推）。 原件检查点 2 拍与工单前缀相符；检查点后请用实控依次点击：North → South。",
+    "signStatus": "已签收并导出回执 signoff-fastest.json：追加 3 拍 / 真实非空推 3，首次真到 (1, −2) 在 tick 4，检查点 mark=4e1aa142。",
+    "receipt": {
+      "schema": "Inertia Dial/WorkOrderSign/1",
+      "routeId": "fastest",
+      "routeName": "最快",
+      "tier": "normal",
+      "caps": {
+        "maxBeats": 5,
+        "maxPushes": 5
+      },
+      "signedAt": "2026-12-06T19:34:19.806Z",
+      "checkpoint": {
+        "archiveSchema": "Inertia Dial/1",
+        "mark": "4e1aa142",
+        "commands": [
+          "wait",
+          "north"
+        ],
+        "ticks": 2
+      },
+      "continuation": {
+        "commands": [
+          "wait",
+          "north",
+          "north",
+          "south"
+        ],
+        "appendedBeats": 3,
+        "realPushes": 3,
+        "emptyBeats": 0,
+        "firstArrivalTick": 4,
+        "endpoint": {
+          "tick": 4,
+          "p": [
+            1,
+            -2
+          ],
+          "v": [
+            -1,
+            -1
+          ],
+          "q": [
+            1,
+            -2
+          ],
+          "u": [
+            -1,
+            -1
+          ]
+        }
+      },
+      "statement": "本续单由 390px 交接页加载第一追加推原件后以真实方向控件跑完，首次真到本盘 (1, −2) 时签收。",
+      "mark": "e55243e5"
+    }
+  },
+  "scenario2_frugal": {
+    "checkpointFigures": {
+      "t": "2",
+      "world": "(2, 0)",
+      "local": "(-2, 0)",
+      "v": "(0, 0)"
+    },
+    "finalFigures": {
+      "t": "5",
+      "world": "(2, 1)",
+      "local": "(1, -2)",
+      "v": "(0, 1)"
+    },
+    "expectText": "最省推办法：北 N → 空拍 · 漂移 → 空拍 · 漂移 → 北 N（追加 4 拍 / 2 推）。 原件检查点 2 拍与工单前缀相符；检查点后请用实控依次点击：Drift → Drift → North。",
+    "signStatus": "已签收并导出回执 signoff-frugal.json：追加 4 拍 / 真实非空推 2，首次真到 (1, −2) 在 tick 5，检查点 mark=4e1aa142。",
+    "receipt": {
+      "schema": "Inertia Dial/WorkOrderSign/1",
+      "routeId": "frugal",
+      "routeName": "最省推",
+      "tier": "normal",
+      "caps": {
+        "maxBeats": 5,
+        "maxPushes": 5
+      },
+      "signedAt": "2026-12-06T19:34:21.022Z",
+      "checkpoint": {
+        "archiveSchema": "Inertia Dial/1",
+        "mark": "4e1aa142",
+        "commands": [
+          "wait",
+          "north"
+        ],
+        "ticks": 2
+      },
+      "continuation": {
+        "commands": [
+          "wait",
+          "north",
+          "wait",
+          "wait",
+          "north"
+        ],
+        "appendedBeats": 4,
+        "realPushes": 2,
+        "emptyBeats": 2,
+        "firstArrivalTick": 5,
+        "endpoint": {
+          "tick": 5,
+          "p": [
+            2,
+            1
+          ],
+          "v": [
+            0,
+            1
+          ],
+          "q": [
+            1,
+            -2
+          ],
+          "u": [
+            1,
+            0
+          ]
+        }
+      },
+      "statement": "本续单由 390px 交接页加载第一追加推原件后以真实方向控件跑完，首次真到本盘 (1, −2) 时签收。",
+      "mark": "2e7c1369"
+    }
+  },
+  "tightReason": "本档上限为追加 ≤ 3 拍且真实非空推 ≤ 2 推：枚举实盘全部合法动作后没有同时满足两限、且首次真到 (1, −2) 的办法。 拍数瓶颈：在 ≤ 3 拍内唯一/最短的到盘办法是「北 N → 北 N → 南 S」，追加 3 拍，但含 3 次真实非空推，超过 2 推上限。 推数瓶颈：最省推办法「北 N → 空拍 · 漂移 → 空拍 · 漂移 → 北 N」只用 2 次非空推，但需要追加 4 拍，超过 3 拍上限。 两条 Pareto 边界点分别是 (追加 3 拍, 3 推) 与 (追加 4 拍, 2 推)，上限矩形 (3 拍, 2 推) 不包含任何边界点，故收紧档无合法解；普通档 (5, 5) 保留可用。",
+  "catcher_matrix_short": [
+    "固定夹座\t0\t-1\t-1\t可接（均 ≤ 1.25）",
+    "实转夹座\t0.5\t-2\t-1.5\t不可接（超 1.25）",
+    "罩覆夹座\t0\t-1\t待补（罩）\t未知 · 待补"
+  ],
+  "catcher_live_reads": {
+    "fixedX": "Relative X: -1 (q=(1, -2), u=(-1, -1), ω=0)",
+    "rotorShortX": "Relative X: -2 (q=(1, -2), u=(-1, -1), ω=0.5)",
+    "rotorShortY": "Relative Y: -1.5 (q=(1, -2), u=(-1, -1), ω=0.5)",
+    "coveredX": "Relative X: -1 (q=(1, -2), u=(-1, -1), ω=0)",
+    "coveredY": "Covered · pending",
+    "rotorFrugalX": "Relative X: 0 (q=(1, -2), u=(1, 0), ω=0.5)",
+    "rotorFrugalY": "Relative Y: -0.5 (q=(1, -2), u=(1, 0), ω=0.5)"
+  },
+  "catcher_handoff_fixed": {
+    "verify": "首读原单校验通过：固定夹座（ω=0）；源轨标记 483296db；首读 X=-1（q=(1, -2)，u=(-1, -1)）。",
+    "yRead": "Relative Y: -1 (q=(1, -2), u=(-1, -1), ω=0)",
+    "verdict": "X=-1，Y=-1｜|X|=1，|Y|=1｜限 1.25｜两向绝对值 1、1 均 ≤ 1.25，可以接收。",
+    "signStatus": "已签收并导出回执 reading-signoff-fixed.json（mark=7f855dfa）。"
+  },
+  "catcher_handoff_covered": {
+    "yRead": "Covered · pending（罩读未知，保持待补）",
+    "verdict": "Y 向被罩：罩读未知，保持待补，不能填或签。"
+  },
+  "fraudUi": {
+    "seat-swap": {
+      "verifyText": "原单校验拒绝：\n· 首读分量与实夹座/出件/源轨重算不符：单上 X=-1，实读 X=-2（改一分量或换座沿用都会在此被拒）。\n· 首读绑定的夹座角速度与实夹座不符。"
+    },
+    "component-edit": {
+      "verifyText": "原单校验拒绝：\n· 首读分量与实夹座/出件/源轨重算不符：单上 X=-0.25，实读 X=-1（改一分量或换座沿用都会在此被拒）。"
+    },
+    "covered-supplement": {
+      "verifyText": "原单校验拒绝：\n· 罩住的 Y 通道不得用补读数值顶替：罩读未知必须保持待补。"
+    }
+  },
+  "finishedAt": "2026-12-06T19:34:26+0000"
+}
